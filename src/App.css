@@ -1,0 +1,22 @@
+.App {
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.App.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.App.dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+main {
+  width: 100%;
+}
